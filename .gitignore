@@ -1,0 +1,9 @@
+data/
+datasets/
+embeddings/
+results/
+.venv/
+514_1.pdf
+report.tex
+todo.txt
+WORKFLOW.md
